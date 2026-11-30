@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.6.0](https://github.com/rbrownwsws/setup-melange/compare/v1.5.1...v1.6.0) (2026-11-30)
+
+
+### Features
+
+* **deps:** update dependency chainguard-dev/melange to v0.66.0 ([#39](https://github.com/rbrownwsws/setup-melange/issues/39)) ([dc6ccc2](https://github.com/rbrownwsws/setup-melange/commit/dc6ccc2e08fc78a519e1267231d8639d70f14378))
+
+
+### Bug Fixes
+
+* **deps:** update sigstore/cosign-installer action to v4.1.4 ([#40](https://github.com/rbrownwsws/setup-melange/issues/40)) ([d74823d](https://github.com/rbrownwsws/setup-melange/commit/d74823dc22733e647afdc6d3b882b359307da015))
+
 ## [1.5.1](https://github.com/rbrownwsws/setup-melange/compare/v1.5.0...v1.5.1) (2026-11-12)
 
 
