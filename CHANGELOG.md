@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.2](https://github.com/rbrownwsws/setup-melange/compare/v1.6.1...v1.6.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency chainguard-dev/melange to v0.66.3 ([#45](https://github.com/rbrownwsws/setup-melange/issues/45)) ([5c7f724](https://github.com/rbrownwsws/setup-melange/commit/5c7f72452be3ebe9e919cd780456f518173d1c7c))
+
 ## [1.6.1](https://github.com/rbrownwsws/setup-melange/compare/v1.6.0...v1.6.1) (2026-12-11)
 
 
